@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ProjetWS</string>
+
+    <string-array name="villes">
+        <item>Casablanca</item>
+        <item>Rabat</item>
+        <item>Marrakech</item>
+        <item>Fès</item>
+        <item>Tanger</item>
+        <item>Agadir</item>
+        <item>Oujda</item>
+        <item>Meknès</item>
+    </string-array>
+</resources>

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Lab9_ProjetWS" parent="Theme.Material3.DayNight.NoActionBar">
+        ...
+    </style>
+
+    <style name="Theme.Lab9_ProjetWS" parent="Base.Theme.Lab9_ProjetWS">
+        ...
+    </style>
+</resources>
